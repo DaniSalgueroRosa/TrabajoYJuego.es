@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/juegos.css?v=f5dc461d">
 <link rel="stylesheet" href="app.css?v=8580766d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Juego de parejas: memoriza las cartas","description":"Da la vuelta a las cartas de dos en dos y encuentra todas las parejas. Tres tamaños de tablero, figuras con forma y color propios.","url":"https://trabajoyjuego.es/juegos/parejas/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"GameApplication","datePublished":"2026-11-14","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"parejas, memoria, cartas, concentración"}</script>
@@ -53,6 +53,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -60,7 +73,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -117,6 +130,10 @@
   <p>Las figuras son formas geométricas: círculo, cuadrado, triángulo, rombo, estrella, cruz, corazón, hexágono, luna, rayo, gota y flecha. Cada una tiene un color propio, pero además se distingue por su silueta, de modo que no hace falta ver bien los colores para jugar. Todas las cartas tienen nombre para los lectores de pantalla.</p>
   <h2>Cómo memorizar mejor</h2>
   <p>Ve descubriendo cartas siguiendo siempre un orden, por ejemplo de izquierda a derecha y de arriba abajo, y ponle nombre a cada figura en voz baja. Agrupar las cartas por zonas ayuda: «la estrella está arriba a la derecha». Intenta no repetir una carta ya vista si no sabes dónde está su pareja.</p>
+  <h2>Un juego con mucha historia</h2>
+  <p>Las parejas, también conocidas como «memory», son uno de los juegos de memoria más antiguos y extendidos: se juegan con cartas de papel desde mucho antes de los ordenadores, en casa y en las aulas. Entrenan la memoria de trabajo visoespacial, la que usamos para recordar dónde hemos dejado algo hace un momento.</p>
+  <h2>Cuántos intentos son una buena partida</h2>
+  <p>Al principio no hay forma de acertar más que por suerte, así que es normal necesitar bastantes más intentos que el mínimo. Como referencia orientativa, en el tablero fácil de 6 parejas una partida con 10 u 11 intentos ya es buena, y en el difícil de 12 parejas, bajar de 25 requiere bastante concentración. Lo que más intentos ahorra es no levantar nunca una carta «al azar» cuando ya sabes dónde está la pareja de la primera que has girado.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Cómo se calcula la puntuación?</summary>
@@ -134,6 +151,12 @@
     <summary>¿Hay límite de intentos?</summary>
     <p>No. Puedes tardar todo lo que necesites, pero cuantos menos intentos hagas, más puntos consigues.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <p class="ficha-volver ficha-volver--pie"><a class="boton-retro" href="../../juegos/">Volver a todos los juegos</a></p>
@@ -173,6 +196,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -186,7 +210,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
 <script src="../../assets/js/juegos.js?v=0c229eb8" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=843a2a13" defer></script>
 </body>
 </html>

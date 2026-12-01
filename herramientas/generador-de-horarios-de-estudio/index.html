@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/herramientas.css?v=2ef23fd3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Generador de horarios de estudio","description":"Genera un horario semanal de estudio repartiendo tus asignaturas por días y horas, con bloques y descansos a tu medida.","url":"https://trabajoyjuego.es/herramientas/generador-de-horarios-de-estudio/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"UtilitiesApplication","datePublished":"2026-11-14","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://trabajoyjuego.es/herramientas/"},{"@type":"ListItem","position":3,"name":"Estudiantes y FP","item":"https://trabajoyjuego.es/herramientas/categoria/estudiantes/"},{"@type":"ListItem","position":4,"name":"Generador de horarios de estudio","item":"https://trabajoyjuego.es/herramientas/generador-de-horarios-de-estudio/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -102,6 +115,11 @@
   <p>Estudiar en bloques de cincuenta minutos con diez de descanso, o de veinticinco con cinco, funciona mejor para la mayoría que maratones sin pausas. El número de bloques por día sale de dividir tu tiempo disponible entre la suma de bloque y descanso. Con dos horas al día y bloques de 50 minutos con 10 de pausa caben dos bloques, y con tres horas, tres.</p><p>La prioridad no tiene por qué ser fija: sube la de las asignaturas con examen cercano y vuelve a generar el horario cada semana.</p>
   <h2>Usa el resultado</h2>
   <p>Debajo de la tabla puedes copiar el horario como texto y pegarlo en tus notas, en un correo o en el calendario. Esta herramienta no guarda nada: si recargas la página, el horario desaparece, así que copia el resultado antes de salir.</p>
+  <h2>Por qué alternar asignaturas</h2>
+  <p>La investigación sobre técnicas de estudio coincide en dos ideas que este generador aplica. La primera es repartir el estudio en varias sesiones a lo largo de los días, en lugar de concentrarlo todo la víspera del examen: se recuerda más y durante más tiempo. La segunda es intercalar materias o tipos de ejercicio en una misma sesión, lo que obliga al cerebro a cambiar de enfoque y a reconocer qué método toca en cada caso.</p>
+  <h2>Un ejemplo de reparto</h2>
+  <p>Con tres asignaturas de prioridad 5, 3 y 2, y diez bloques de estudio en la semana, el reparto es proporcional: 5, 3 y 2 bloques. Si a mitad de semana te anuncian un examen de la asignatura de prioridad 2, súbela a 4 y vuelve a generar el horario: pasará a llevarse más tiempo sin que tengas que rehacerlo todo a mano.</p>
+  <p>Un consejo práctico: deja algún hueco libre. Un horario sin margen se rompe con el primer imprevisto, y es mejor tener una sesión de repaso «comodín» el fin de semana que vivir con la sensación de ir siempre atrasado.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Cómo se reparte el tiempo entre asignaturas?</summary>
@@ -119,6 +137,12 @@
     <summary>¿Se puede exportar al calendario?</summary>
     <p>Puedes copiar el texto del horario y pegarlo donde quieras. No hay exportación automática.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <aside class="herr-privacidad" aria-label="Privacidad">
@@ -160,6 +184,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -173,7 +198,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
-<script src="../../assets/js/herramientas.js?v=b4cba451" defer></script>
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
+<script src="../../assets/js/herramientas.js?v=8989552e" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=3a5a0b49" defer></script>
 </body>
 </html>

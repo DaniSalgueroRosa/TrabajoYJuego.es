@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/juegos.css?v=f5dc461d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"El impostor","description":"Tres afirmaciones son ciertas y una es mentira. Descubre al impostor antes de que se acabe el tiempo, y aprende algo en cada ronda.","url":"https://trabajoyjuego.es/juegos/el-impostor/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"GameApplication","datePublished":"2026-11-13","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"verdadero o falso, cultura, un jugador"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Juegos","item":"https://trabajoyjuego.es/juegos/"},{"@type":"ListItem","position":3,"name":"Lógica","item":"https://trabajoyjuego.es/juegos/categoria/logica/"},{"@type":"ListItem","position":4,"name":"El impostor","item":"https://trabajoyjuego.es/juegos/el-impostor/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -118,6 +131,9 @@
   <p>Si dos te parecen falsas, repasa cuál contradice algo que sepas con certeza.</p>
   <h2>De dónde salen los datos</h2>
   <p>Cada afirmación ha sido comprobada por el equipo con fuentes de referencia habituales. Si encuentras un error, el banco de datos es un archivo de texto sencillo de corregir.</p>
+  <h2>Mitos muy extendidos que conviene conocer</h2>
+  <p>Una parte de la gracia del juego está en que la afirmación falsa suele ser algo que «todo el mundo sabe». Algunos ejemplos clásicos, que no tienen por qué salir en la partida: la Gran Muralla china no se distingue a simple vista desde la órbita de la Tierra; los murciélagos no son ciegos, y muchos ven bastante bien además de orientarse por ecolocalización; un rayo sí puede caer dos veces en el mismo sitio, y los edificios altos lo reciben muchas veces al año; y los peces de colores recuerdan cosas durante mucho más de tres segundos.</p>
+  <p>La lección práctica sirve fuera del juego: una frase repetida muchas veces no se vuelve verdadera. Ante un dato sorprendente, conviene buscar quién lo dice y en qué se basa, y desconfiar de las afirmaciones redondas sin matices. Las enciclopedias, los organismos científicos y las agencias públicas suelen ser mejores fuentes que una publicación viral.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Puedo repasar lo que fallé?</summary>
@@ -131,6 +147,12 @@
     <summary>¿Se guarda mi puntuación?</summary>
     <p>No: solo cuenta mientras la página siga abierta.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <p class="ficha-volver ficha-volver--pie"><a class="boton-retro" href="../../juegos/">Volver a todos los juegos</a></p>
@@ -170,6 +192,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -183,7 +206,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
 <script src="../../assets/js/juegos.js?v=0c229eb8" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=c8062334" defer></script>
 </body>
 </html>

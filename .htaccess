@@ -23,7 +23,7 @@ AddDefaultCharset UTF-8
 ErrorDocument 404 /404.html
 
 # Nada de lo que no sea una página estática se sirve: archivos ocultos, copias, código fuente, mapas de depuración o este mismo _headers.
-<FilesMatch "^(\.|_headers$|.*\.(bak|old|orig|sql|log|ini|env|py|md|map|zip|tar|gz|sh)$)">
+<FilesMatch "^(\.|_headers$|_redirects$|.*\.(bak|old|orig|sql|log|ini|env|py|md|map|zip|tar|gz|sh)$)">
   <IfModule mod_authz_core.c>
     Require all denied
   </IfModule>
@@ -77,4 +77,15 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTPS} !=on
   RewriteCond %{HTTP:X-Forwarded-Proto} !https
   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # Páginas que se han movido (config/sitio.json → redirecciones): redirección permanente a su nuevo sitio.
+  RewriteRule ^herramientas/conversor\-de\-almacenamiento\-digital/?$ /herramientas/conversor-de-unidades/?magnitud=datos [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-energia/?$ /herramientas/conversor-de-unidades/?magnitud=energia [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-longitud/?$ /herramientas/conversor-de-unidades/?magnitud=longitud [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-peso\-y\-masa/?$ /herramientas/conversor-de-unidades/?magnitud=peso [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-presion/?$ /herramientas/conversor-de-unidades/?magnitud=presion [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-superficie/?$ /herramientas/conversor-de-unidades/?magnitud=superficie [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-temperatura/?$ /herramientas/conversor-de-unidades/?magnitud=temperatura [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-tiempo/?$ /herramientas/conversor-de-unidades/?magnitud=tiempo [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-velocidad/?$ /herramientas/conversor-de-unidades/?magnitud=velocidad [L,R=301]
+  RewriteRule ^herramientas/conversor\-de\-volumen/?$ /herramientas/conversor-de-unidades/?magnitud=volumen [L,R=301]
 </IfModule>

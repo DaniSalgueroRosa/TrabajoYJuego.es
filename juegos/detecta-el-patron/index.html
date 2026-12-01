@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/juegos.css?v=f5dc461d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Detecta el patrón","description":"Series de números y letras con una regla escondida. Descubre cuál es y elige el siguiente elemento entre cuatro opciones.","url":"https://trabajoyjuego.es/juegos/detecta-el-patron/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"GameApplication","datePublished":"2026-11-13","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"series, lógica, un jugador"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Juegos","item":"https://trabajoyjuego.es/juegos/"},{"@type":"ListItem","position":3,"name":"Lógica","item":"https://trabajoyjuego.es/juegos/categoria/logica/"},{"@type":"ListItem","position":4,"name":"Detecta el patrón","item":"https://trabajoyjuego.es/juegos/detecta-el-patron/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -125,6 +138,11 @@
   <p>Si parece caótica, separa los términos en posiciones pares e impares.</p>
   <h2>Series generadas</h2>
   <p>Cada serie se genera al azar con una regla conocida, de modo que siempre hay una única respuesta lógica. Al terminar cada ronda se explica la regla.</p>
+  <h2>Ejemplos resueltos</h2>
+  <p><strong>2, 5, 10, 17, 26, ?</strong> Las diferencias son 3, 5, 7 y 9: crecen de dos en dos, así que la siguiente es 11 y la respuesta es 37. (Son también los cuadrados más uno: 1 + 1, 4 + 1, 9 + 1…)</p>
+  <p><strong>3, 10, 5, 8, 7, 6, ?</strong> Parece caótica hasta que separas las posiciones: en las impares va 3, 5, 7, sumando dos; en las pares, 10, 8, 6, restando dos. Toca una posición impar, así que la respuesta es 9.</p>
+  <p><strong>A, C, F, J, ?</strong> Entre letras, los saltos son 2, 3 y 4, así que el siguiente es de 5. Contando con el alfabeto español, que incluye la Ñ, desde la J (décima letra) se llega a la Ñ, la decimoquinta. Si contaras con el alfabeto inglés saldría la O: por eso es importante saber con qué alfabeto se trabaja.</p>
+  <p>Estas series son las mismas que aparecen en muchos test psicotécnicos de oposiciones y procesos de selección, así que el juego también sirve como entrenamiento para ese tipo de pruebas.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Hay series con letras?</summary>
@@ -138,6 +156,12 @@
     <summary>¿Se guarda mi progreso?</summary>
     <p>No, solo cuenta mientras la página siga abierta.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <p class="ficha-volver ficha-volver--pie"><a class="boton-retro" href="../../juegos/">Volver a todos los juegos</a></p>
@@ -177,6 +201,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -190,7 +215,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
 <script src="../../assets/js/juegos.js?v=0c229eb8" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=3840c6de" defer></script>
 </body>
 </html>

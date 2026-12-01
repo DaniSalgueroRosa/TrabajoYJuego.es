@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/tests.css?v=287ee120">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Test de geografía: ¿de dónde vienes?","description":"Dieciséis preguntas sobre las palabras y rasgos que usas al hablar para saber a qué región hispanohablante suena tu español. Con gráfica de coincidencia.","url":"https://trabajoyjuego.es/tests/test-de-donde-vienes/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"EntertainmentApplication","datePublished":"2026-11-15","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"de dónde vienes, acento español, palabras por países, variedades del español, geografía del español"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Tests","item":"https://trabajoyjuego.es/tests/"},{"@type":"ListItem","position":3,"name":"Idiomas y geografía","item":"https://trabajoyjuego.es/tests/categoria/otros-idiomas/"},{"@type":"ListItem","position":4,"name":"Test de geografía: ¿de dónde vienes?","item":"https://trabajoyjuego.es/tests/test-de-donde-vienes/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/" aria-current="page">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -161,6 +174,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -174,6 +188,7 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
 <script src="../../assets/js/tests.js?v=1d238ba6" defer></script>
 <script src="app.js?v=8c5749ce" defer></script>
 </body>

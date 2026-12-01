@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/tests.css?v=287ee120">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Test de errores ortográficos comunes","description":"Veinticuatro frases con un hueco para comprobar si dominas los errores más típicos: a ver / haber, hecho / echo, por qué / porque y más. Con la regla.","url":"https://trabajoyjuego.es/tests/test-de-errores-ortograficos-comunes/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"EntertainmentApplication","datePublished":"2026-11-15","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"ortografía, faltas de ortografía, a ver o haber, por qué porque, test de ortografía"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Tests","item":"https://trabajoyjuego.es/tests/"},{"@type":"ListItem","position":3,"name":"Idiomas: español","item":"https://trabajoyjuego.es/tests/categoria/espanol/"},{"@type":"ListItem","position":4,"name":"Test de errores ortográficos comunes","item":"https://trabajoyjuego.es/tests/test-de-errores-ortograficos-comunes/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/" aria-current="page">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -104,6 +117,16 @@
     <h2>Una nota sobre las reglas</h2>
     <p>Algunas normas han cambiado en los últimos años: por ejemplo, la palabra solo ya no se tilda nunca, y guion y truhan se escriben sin tilde. El test sigue la norma vigente, aunque la costumbre de escribir de otra manera esté muy extendida.</p>
     <p>Puedes repetirlo cuando quieras: las preguntas de cada franja se barajan y el orden de las respuestas cambia.</p>
+    <h2>Una chuleta rápida de las dudas más frecuentes</h2>
+    <ul>
+      <li><strong>A ver / haber</strong>: «a ver» es de mirar («a ver qué pasa»); «haber» es el verbo («debe haber un error»).</li>
+      <li><strong>Hecho / echo</strong>: «hecho» es de hacer («lo he hecho»); «echo» es de echar («echo sal»).</li>
+      <li><strong>Sino / si no</strong>: «sino» opone («no es rojo, sino azul»); «si no» es condición («si no vienes, me voy»).</li>
+      <li><strong>Porque / por qué / porqué</strong>: causa, pregunta y sustantivo («no sé por qué lo hizo, pero imagino el porqué: porque quería»).</li>
+      <li><strong>Ahí / hay / ay</strong>: lugar, verbo haber y exclamación.</li>
+      <li><strong>Tampoco / tan poco</strong>: «tampoco» niega; «tan poco» es cantidad («comes tan poco…»).</li>
+    </ul>
+    <p>Un truco para la mayoría de estas parejas es sustituir: si en lugar de «haber» puedes decir «tener que existir», es el verbo; si puedes poner «veamos», es «a ver».</p>
     <h2>Preguntas frecuentes</h2>
     <details>
       <summary>¿Qué ortografía sigue?</summary>
@@ -121,7 +144,13 @@
       <summary>¿Se guardan mis respuestas?</summary>
       <p>No. Todo se calcula en tu navegador y se pierde al recargar la página.</p>
     </details>
+  <aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
   </div>
+</aside>
+</div>
 </section>
 
   <div class="contenedor">
@@ -161,6 +190,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -174,7 +204,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
 <script src="../../assets/js/tests.js?v=1d238ba6" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=d4cba134" defer></script>
 </body>
 </html>

@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/juegos.css?v=f5dc461d">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Mayor o menor","description":"Te damos un dato y tú adivinas si el siguiente es mayor o menor: habitantes, altitudes, ríos y fechas. Aguanta la racha con dos vidas.","url":"https://trabajoyjuego.es/juegos/mayor-menor/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"GameApplication","datePublished":"2026-11-13","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"comparar, datos, un jugador"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Juegos","item":"https://trabajoyjuego.es/juegos/"},{"@type":"ListItem","position":3,"name":"Geografía","item":"https://trabajoyjuego.es/juegos/categoria/geografia/"},{"@type":"ListItem","position":4,"name":"Mayor o menor","item":"https://trabajoyjuego.es/juegos/mayor-menor/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -121,6 +134,9 @@
   <p>Fíjate en el orden de magnitud, no en el número exacto.</p>
   <p>En las fechas, sitúa los hechos en siglos.</p>
   <p>Un dato que ya has visto en esta partida puede volver a aparecer: apréndelo.</p>
+  <h2>Datos de referencia que ayudan</h2>
+  <p>Tener unos cuantos números «ancla» en la cabeza hace que el resto se compare solo. En población, España ronda los 49 millones de habitantes, Francia los 68 y Alemania los 83; Portugal se queda en unos 10. En altitud, el Everest mide 8.849 metros, el Aconcagua, el techo de América, casi 7.000, el Mont Blanc unos 4.800 y el Teide, el pico más alto de España, 3.715. En ríos, el Nilo y el Amazonas superan los 6.000 kilómetros, mientras que el Tajo, el más largo de la península ibérica, ronda los 1.000.</p>
+  <p>Con las fechas pasa lo mismo: si sabes que la imprenta de Gutenberg es de mediados del siglo XV y el descubrimiento de América de 1492, cualquier hecho medieval queda antes y cualquier hecho de la Ilustración, después. No hace falta saber el año exacto de cada cosa: basta con situarla en la línea correcta respecto a la referencia que tienes en pantalla.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Por qué dos vidas?</summary>
@@ -134,6 +150,12 @@
     <summary>¿Se guarda mi mejor racha?</summary>
     <p>No: solo cuenta mientras la página siga abierta.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <p class="ficha-volver ficha-volver--pie"><a class="boton-retro" href="../../juegos/">Volver a todos los juegos</a></p>
@@ -173,6 +195,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -186,7 +209,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
 <script src="../../assets/js/juegos.js?v=0c229eb8" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=29b811b9" defer></script>
 </body>
 </html>

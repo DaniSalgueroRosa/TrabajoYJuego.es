@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://trabajoyjuego.es/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/herramientas/</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/herramientas/categoria/pdf-documentos/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://trabajoyjuego.es/herramientas/categoria/conversores/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/herramientas/categoria/imagenes/</loc>
@@ -181,44 +181,8 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-almacenamiento-digital/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-longitud/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-peso-y-masa/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-volumen/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-temperatura/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-superficie/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-tiempo/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-velocidad/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-presion/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/conversor-de-energia/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <loc>https://trabajoyjuego.es/herramientas/conversor-de-unidades/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/herramientas/convertidor-universal-de-imagenes/</loc>
@@ -933,10 +897,6 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/juegos/categoria/casino-azar/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/juegos/palabra-infinita/</loc>
     <lastmod>2026-11-13</lastmod>
   </url>
@@ -1273,30 +1233,6 @@
     <lastmod>2026-11-22</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/juegos/ruleta-europea/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/blackjack/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/tragaperras/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/abrir-sobres/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/video-poker/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/raspa-y-gana/</loc>
-    <lastmod>2026-11-22</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/juegos/adivina-el-tiempo/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
@@ -1342,7 +1278,7 @@
   </url>
   <url>
     <loc>https://trabajoyjuego.es/tests/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/tests/categoria/velocidad-clics/</loc>
@@ -1369,20 +1305,8 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/categoria/tdah/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/tests/categoria/relaciones/</loc>
     <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/categoria/cultura-pop/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/categoria/series-cine/</loc>
-    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/tests/categoria/espanol/</loc>
@@ -1525,10 +1449,6 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-pureza-de-rice/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/tests/test-soldado-poeta-o-rey/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
@@ -1549,10 +1469,6 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/reloj-de-la-muerte/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/tests/test-le-gusto/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
@@ -1567,90 +1483,6 @@
   <url>
     <loc>https://trabajoyjuego.es/tests/calculadora-de-amor/</loc>
     <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-orientacion-sexual/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-omegaverse/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-lesbico/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-homosexual/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-bisexual/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-trans/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-naruto/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-dragon-ball/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-jujutsu-kaisen/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-haikyu/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-jojos-bizarre-adventure/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-percy-jackson/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-juego-de-tronos/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-del-universo-dc/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-south-park/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-marvel/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-harry-potter/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-star-wars/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-stranger-things/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-breaking-bad/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-los-simpson/</loc>
-    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/tests/test-de-nivel-de-vocabulario-de-espanol/</loc>
@@ -1689,24 +1521,12 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-tdah-en-adultos/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-tda-inatencion/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-hiperactividad-e-impulsividad/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-tdah-en-ninos/</loc>
-    <lastmod>2026-11-26</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/legal/</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://trabajoyjuego.es/legal/sobre-el-proyecto/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/legal/politica-de-cookies/</loc>
@@ -1722,10 +1542,14 @@
   </url>
   <url>
     <loc>https://trabajoyjuego.es/actualizaciones/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+  <url>
+    <loc>https://trabajoyjuego.es/actualizaciones/version-1-2/</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://trabajoyjuego.es/actualizaciones/version-1-1/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-27</lastmod>
   </url>
 </urlset>

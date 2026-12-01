@@ -1,0 +1,11 @@
+# Páginas que se han movido. Archivo generado por «python3 sitio.py construir» a partir de config/sitio.json → redirecciones.
+/herramientas/conversor-de-almacenamiento-digital/ /herramientas/conversor-de-unidades/?magnitud=datos 301
+/herramientas/conversor-de-energia/ /herramientas/conversor-de-unidades/?magnitud=energia 301
+/herramientas/conversor-de-longitud/ /herramientas/conversor-de-unidades/?magnitud=longitud 301
+/herramientas/conversor-de-peso-y-masa/ /herramientas/conversor-de-unidades/?magnitud=peso 301
+/herramientas/conversor-de-presion/ /herramientas/conversor-de-unidades/?magnitud=presion 301
+/herramientas/conversor-de-superficie/ /herramientas/conversor-de-unidades/?magnitud=superficie 301
+/herramientas/conversor-de-temperatura/ /herramientas/conversor-de-unidades/?magnitud=temperatura 301
+/herramientas/conversor-de-tiempo/ /herramientas/conversor-de-unidades/?magnitud=tiempo 301
+/herramientas/conversor-de-velocidad/ /herramientas/conversor-de-unidades/?magnitud=velocidad 301
+/herramientas/conversor-de-volumen/ /herramientas/conversor-de-unidades/?magnitud=volumen 301

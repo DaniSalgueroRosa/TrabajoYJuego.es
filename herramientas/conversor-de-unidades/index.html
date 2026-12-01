@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; https:; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https:; img-src &#x27;self&#x27; data: blob: https:; font-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https:; media-src &#x27;self&#x27; blob: data: https:; worker-src &#x27;self&#x27; blob:; manifest-src &#x27;self&#x27;; frame-src https:; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;self&#x27;">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conversor de unidades | TrabajoYJuego</title>
+<meta name="description" content="Convierte longitud, peso, volumen, superficie, temperatura, tiempo, velocidad, presión, energía y datos al instante, con tabla de equivalencias.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="google-adsense-account" content="ca-pub-9072387937265621">
+<link rel="canonical" href="https://trabajoyjuego.es/herramientas/conversor-de-unidades/">
+<meta name="theme-color" content="#1D3A34">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TrabajoYJuego">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Conversor de unidades | TrabajoYJuego">
+<meta property="og:description" content="Convierte longitud, peso, volumen, superficie, temperatura, tiempo, velocidad, presión, energía y datos al instante, con tabla de equivalencias.">
+<meta property="og:url" content="https://trabajoyjuego.es/herramientas/conversor-de-unidades/">
+<meta property="og:image" content="https://trabajoyjuego.es/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logotipo de TrabajoYJuego">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Conversor de unidades | TrabajoYJuego">
+<meta name="twitter:description" content="Convierte longitud, peso, volumen, superficie, temperatura, tiempo, velocidad, presión, energía y datos al instante, con tabla de equivalencias.">
+<meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
+<link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
+<link rel="stylesheet" href="../../assets/css/herramientas.css?v=2ef23fd3">
+<link rel="stylesheet" href="app.css?v=45c2a7e4">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Conversor de unidades","description":"Convierte longitud, peso, volumen, superficie, temperatura, tiempo, velocidad, presión, energía y datos al instante, con tabla de equivalencias.","url":"https://trabajoyjuego.es/herramientas/conversor-de-unidades/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"UtilitiesApplication","datePublished":"2026-12-01","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"},"keywords":"conversor, unidades, medidas, equivalencias"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://trabajoyjuego.es/herramientas/"},{"@type":"ListItem","position":3,"name":"Conversores","item":"https://trabajoyjuego.es/herramientas/categoria/conversores/"},{"@type":"ListItem","position":4,"name":"Conversor de unidades","item":"https://trabajoyjuego.es/herramientas/conversor-de-unidades/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Cuántos centímetros tiene una pulgada?","acceptedAnswer":{"@type":"Answer","text":"Exactamente 2,54. Es una definición internacional, no una aproximación."}},{"@type":"Question","name":"¿Cuántos kilómetros son 10 millas?","acceptedAnswer":{"@type":"Answer","text":"16,09344 kilómetros. Un kilómetro equivale a unas 0,6214 millas."}},{"@type":"Question","name":"¿Qué es una milla náutica?","acceptedAnswer":{"@type":"Answer","text":"Una unidad de navegación marítima y aérea de 1.852 metros, distinta de la milla terrestre."}},{"@type":"Question","name":"¿Puedo introducir decimales?","acceptedAnswer":{"@type":"Answer","text":"Sí, con coma o con punto. El resultado usa el formato español, con coma decimal y punto en los miles."}},{"@type":"Question","name":"¿Cuántas libras son 70 kilos?","acceptedAnswer":{"@type":"Answer","text":"Unas 154,32 libras. Se divide el peso en kilos entre 0,45359237."}},{"@type":"Question","name":"¿Cuántos gramos tiene una onza?","acceptedAnswer":{"@type":"Answer","text":"28,349523125 gramos, aunque en recetas se suele redondear a 28 o 30."}},{"@type":"Question","name":"¿Una tonelada son mil kilos?","acceptedAnswer":{"@type":"Answer","text":"Sí, la tonelada métrica equivale a 1.000 kg. No es la tonelada corta estadounidense, que no incluye este conversor."}},{"@type":"Question","name":"¿Hay que registrarse para convertir?","acceptedAnswer":{"@type":"Answer","text":"No. La herramienta funciona en tu navegador, sin cuenta y sin guardar nada."}},{"@type":"Question","name":"¿Cuántos mililitros tiene una taza?","acceptedAnswer":{"@type":"Answer","text":"La taza estadounidense equivale a 236,5882365 ml. En recetas se redondea a 240 ml."}},{"@type":"Question","name":"¿Qué diferencia hay entre el galón de EE. UU. y el británico?","acceptedAnswer":{"@type":"Answer","text":"El estadounidense mide 3,785 litros y el británico 4,546 litros, aproximadamente un 20 % más."}},{"@type":"Question","name":"¿Cuántos litros hay en un metro cúbico?","acceptedAnswer":{"@type":"Answer","text":"Mil litros. Un depósito de 2 m³ contiene 2.000 litros."}},{"@type":"Question","name":"¿Puedo convertir líquidos y sólidos?","acceptedAnswer":{"@type":"Answer","text":"La herramienta convierte volumen, no masa. Para pasar de volumen a peso hace falta la densidad del producto."}},{"@type":"Question","name":"¿Cuántos metros cuadrados tiene una hectárea?","acceptedAnswer":{"@type":"Answer","text":"10.000 m². También equivale a 0,01 km² o a 2,471 acres."}},{"@type":"Question","name":"¿Cuántas hectáreas son 1 km²?","acceptedAnswer":{"@type":"Answer","text":"100 hectáreas. Un kilómetro cuadrado es un cuadrado de mil metros de lado."}},{"@type":"Question","name":"¿Cómo paso de pies cuadrados a metros cuadrados?","acceptedAnswer":{"@type":"Answer","text":"Multiplica por 0,09290304 o usa el conversor: escribe los pies cuadrados y elige metros cuadrados."}},{"@type":"Question","name":"¿La herramienta guarda mis consultas?","acceptedAnswer":{"@type":"Answer","text":"No. No se almacena ninguna cantidad ni historial en tu equipo ni se envía a ningún servidor."}},{"@type":"Question","name":"¿Cuántos grados Fahrenheit son 0 °C?","acceptedAnswer":{"@type":"Answer","text":"32 °F. Es el punto de congelación del agua en la escala Fahrenheit."}},{"@type":"Question","name":"¿Se escribe «grados Kelvin»?","acceptedAnswer":{"@type":"Answer","text":"No. Se dice simplemente «kelvin» y se escribe K, sin el símbolo de grado."}},{"@type":"Question","name":"¿Por qué me dice que el valor es imposible?","acceptedAnswer":{"@type":"Answer","text":"Porque has escrito una temperatura inferior al cero absoluto, −273,15 °C, −459,67 °F o 0 K."}},{"@type":"Question","name":"¿Admite números negativos y decimales?","acceptedAnswer":{"@type":"Answer","text":"Sí, con coma o con punto. Escribe, por ejemplo, −5,5 o 36,6."}},{"@type":"Question","name":"¿Cuántos minutos tiene un día?","acceptedAnswer":{"@type":"Answer","text":"1.440 minutos: 24 horas multiplicadas por 60."}},{"@type":"Question","name":"¿Cuántas horas tiene un año?","acceptedAnswer":{"@type":"Answer","text":"8.766 horas en un año medio de 365,25 días, y 8.760 en un año de 365 días sin bisiesto."}},{"@type":"Question","name":"¿Por qué un mes equivale a 30,4375 días?","acceptedAnswer":{"@type":"Answer","text":"Es el promedio: 365,25 días entre doce meses. Los meses reales tienen entre 28 y 31 días."}},{"@type":"Question","name":"¿Sirve para calcular la diferencia entre dos fechas?","acceptedAnswer":{"@type":"Answer","text":"No. Convierte duraciones. Para fechas concretas usa una calculadora de días entre fechas."}},{"@type":"Question","name":"¿Cómo paso de km/h a m/s?","acceptedAnswer":{"@type":"Answer","text":"Divide entre 3,6. Por ejemplo, 90 km/h son 25 m/s."}},{"@type":"Question","name":"¿Cuántos km/h son 60 millas por hora?","acceptedAnswer":{"@type":"Answer","text":"96,56 km/h. Cada milla por hora equivale a 1,609344 km/h."}},{"@type":"Question","name":"¿Qué es un nudo?","acceptedAnswer":{"@type":"Answer","text":"Una milla náutica por hora, o sea, 1,852 km/h."}},{"@type":"Question","name":"¿El valor de Mach es exacto?","acceptedAnswer":{"@type":"Answer","text":"Es el valor estándar al nivel del mar, a 15 °C. En altura, la velocidad del sonido es menor."}},{"@type":"Question","name":"¿Cuántos psi son 2 bar?","acceptedAnswer":{"@type":"Answer","text":"Unos 29 psi. Un bar equivale a 14,5038 psi."}},{"@type":"Question","name":"¿Cuántos pascales tiene una atmósfera?","acceptedAnswer":{"@type":"Answer","text":"101.325 pascales, o 1.013,25 hPa."}},{"@type":"Question","name":"¿Son lo mismo mmHg y torr?","acceptedAnswer":{"@type":"Answer","text":"Son casi idénticos: 1 torr es 1/760 de atmósfera, y 1 mmHg se define con la densidad del mercurio. La diferencia es de una parte entre siete millones."}},{"@type":"Question","name":"¿Sirve para medir mi presión?","acceptedAnswer":{"@type":"Answer","text":"No. Solo convierte unidades. Un manómetro o un tensiómetro son los que miden."}},{"@type":"Question","name":"¿Cuántos kJ tiene una kcal?","acceptedAnswer":{"@type":"Answer","text":"4,184 kJ. Para pasar de kcal a kJ se multiplica por 4,184."}},{"@type":"Question","name":"¿Cuántos kWh son 3.600 kJ?","acceptedAnswer":{"@type":"Answer","text":"Un kWh. Un kilovatio hora es la energía de un aparato de 1.000 vatios funcionando durante una hora."}},{"@type":"Question","name":"¿La caloría de un alimento es una kilocaloría?","acceptedAnswer":{"@type":"Answer","text":"Sí. Las etiquetas con «Cal» o «calorías» hablan de kilocalorías."}},{"@type":"Question","name":"¿Cuántos julios son 1 BTU?","acceptedAnswer":{"@type":"Answer","text":"Unos 1.055 julios, concretamente 1.055,05585262 J en la definición de las tablas internacionales."}},{"@type":"Question","name":"¿Por qué un disco de 1 TB muestra 931 GB?","acceptedAnswer":{"@type":"Answer","text":"Porque el fabricante cuenta 1 TB como un billón de bytes y el sistema operativo lo divide entre 1.073.741.824 para expresarlo en gibibytes: 931,32."}},{"@type":"Question","name":"¿Cuántos MB tiene un GB?","acceptedAnswer":{"@type":"Answer","text":"Mil megabytes en el sistema decimal y 1.024 mebibytes en el binario. Elige la pareja de unidades que corresponda a tu caso."}},{"@type":"Question","name":"¿Qué diferencia hay entre Mb y MB?","acceptedAnswer":{"@type":"Answer","text":"La b minúscula indica bits y la B mayúscula indica bytes. Un megabyte equivale a ocho megabits."}},{"@type":"Question","name":"¿El resultado queda guardado?","acceptedAnswer":{"@type":"Answer","text":"No. La conversión se calcula en tu navegador y desaparece al cerrar o recargar la página."}}]}</script>
+<script src="../../assets/js/analitica.js?v=f849f6c7"></script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NXS4G4GQ"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9072387937265621" crossorigin="anonymous"></script>
+
+</head>
+<body data-seccion="herramientas" data-item="conversor-de-unidades">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor cabecera-interior">
+    <a class="cabecera-marca" href="../../"><img src="../../assets/img/logo.svg" alt="TrabajoYJuego, ir a la portada" width="311" height="52"></a>
+    <nav class="cabecera-nav" aria-label="Secciones">
+      <ul>
+        <li data-grupo="trabajo"><a href="../../herramientas/" aria-current="page">Herramientas</a></li>
+        <li data-grupo="trabajo"><a href="../../recursos/">Recursos</a></li>
+        <li data-grupo="juego" class="cabecera-cambio"><a href="../../juegos/">Juegos</a></li>
+        <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
+      </ul>
+    </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
+  </div>
+</header>
+
+<main id="contenido" tabindex="-1" data-mundo="trabajo">
+<div class="contenedor anuncio-marco">
+  <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </aside>
+</div>
+
+<article class="ficha">
+  <header class="ficha-cabecera">
+    <div class="contenedor">
+      <nav class="migas" aria-label="Ruta de navegación">
+  <ol>
+    <li><a href="../../">Inicio</a></li>
+    <li><a href="../../herramientas/">Herramientas</a></li>
+    <li><a href="../../herramientas/categoria/conversores/">Conversores</a></li>
+    <li><span aria-current="page">Conversor de unidades</span></li>
+  </ol>
+</nav>
+
+      <h1 class="ficha-titulo">Conversor de unidades</h1>
+      <p class="ficha-lead">Convierte longitud, peso, volumen, superficie, temperatura, tiempo, velocidad, presión, energía y datos al instante, con tabla de equivalencias.</p>
+      <div class="ficha-meta">
+        <p>Publicado el <time datetime="2026-12-01">1 de diciembre de 2026</time></p>
+        <ul class="ficha-etiquetas" aria-label="Etiquetas">
+          <li>conversor</li>
+          <li>unidades</li>
+          <li>medidas</li>
+          <li>equivalencias</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+  <div class="contenedor ficha-cuerpo">
+<div class="herr" id="herr" data-herramienta="conversor-de-unidades">
+  <noscript><p class="herr-estado herr-estado--aviso">Esta herramienta necesita JavaScript. Actívalo en tu navegador y recarga la página.</p></noscript>
+  <p class="herr-vacio" id="herr-carga">Cargando la herramienta…</p>
+</div>
+
+<div class="herr-texto">
+  <h2>Diez magnitudes en un solo conversor</h2>
+  <p>Elige la magnitud con los botones de arriba, escribe la cantidad y verás el resultado al momento, junto con una tabla con todas las unidades de esa magnitud. El botón «Intercambiar» da la vuelta a la conversión y «Copiar resultado» te deja el texto listo para pegar. Las cuentas se hacen en tu navegador con los factores de conversión oficiales y nada se envía ni se guarda.</p>
+  <p>Antes había un conversor distinto para cada magnitud. Ahora están todos juntos porque es habitual pasar de una a otra en la misma tarea: en una receta americana aparecen tazas, onzas y grados Fahrenheit; en una ficha técnica, potencia, presión y velocidad. Debajo tienes una guía de cada magnitud con ejemplos reales, las equivalencias que más se buscan y los errores que conviene evitar.</p>
+  <nav class="cu-guia" aria-label="Guía por magnitud">
+  <ul>
+    <li><a href="#cu-longitud">Longitud</a></li>
+    <li><a href="#cu-peso">Peso y masa</a></li>
+    <li><a href="#cu-volumen">Volumen</a></li>
+    <li><a href="#cu-superficie">Superficie</a></li>
+    <li><a href="#cu-temperatura">Temperatura</a></li>
+    <li><a href="#cu-tiempo">Tiempo</a></li>
+    <li><a href="#cu-velocidad">Velocidad</a></li>
+    <li><a href="#cu-presion">Presión</a></li>
+    <li><a href="#cu-energia">Energía</a></li>
+    <li><a href="#cu-datos">Almacenamiento digital</a></li>
+  </ul>
+  </nav>
+  <aside class="anuncio anuncio--texto" aria-label="Publicidad" data-posicion="texto">
+  <p class="anuncio-rotulo">Publicidad</p>
+  <ins class="adsbygoogle adsbygoogle--articulo" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-9072387937265621" data-ad-slot="7386689829"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+
+<h2>Cómo leer los resultados</h2>
+  <p>Los números se escriben como en España: coma para los decimales y punto para los miles. Si el resultado es muy grande o muy pequeño, por ejemplo al pasar años luz a milímetros, aparece en notación científica (1,5e+12 significa 1,5 por diez elevado a doce). Se muestran hasta doce cifras significativas, más que suficientes para cualquier uso práctico. Algunas unidades tienen varias versiones, como la milla terrestre y la náutica, el galón de Estados Unidos y el imperial, o el megabyte decimal y el binario: cada una sale con su nombre completo para que no las confundas.</p>
+  <section class="cu-bloque" id="cu-longitud" aria-labelledby="cu-longitud-titulo">
+  <h2 id="cu-longitud-titulo">Longitud</h2>
+  <h3>Del sistema métrico a las medidas anglosajonas</h3>
+  <p>En España medimos en metros y kilómetros, pero muchas especificaciones, series, recetas de bricolaje y manuales vienen en pulgadas, pies y millas. La pulgada mide exactamente 2,54 centímetros, el pie son doce pulgadas (30,48 cm) y la yarda, tres pies (91,44 cm). La milla terrestre equivale a 1.609,344 metros.</p>
+  <h3>Pantallas, neumáticos y alturas en pulgadas y pies</h3>
+  <p>Una televisión de 55 pulgadas mide 139,7 cm en diagonal; un monitor de 27 pulgadas, 68,58 cm. En aviación, la altitud de vuelo se da en pies, de modo que 35.000 pies son unos 10.668 metros. Pon la cantidad, elige Pie de origen y Metro de destino para hacer esa cuenta en un momento.</p>
+  <h3>Millas náuticas y año luz</h3>
+  <p>La milla náutica, que usan barcos y aviones, mide exactamente 1.852 metros y se corresponde con un minuto de latitud. El año luz es la distancia que recorre la luz en un año: 9.460.730.472.580.800 metros. Con distancias tan grandes, el resultado se muestra en notación científica para que sea legible.</p><p>La tabla inferior recoge las doce unidades a la vez, así que no hace falta repetir la conversión para cada una.</p>
+  <p class="cu-volver"><a href="?magnitud=longitud">Convertir longitud</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-peso" aria-labelledby="cu-peso-titulo">
+  <h2 id="cu-peso-titulo">Peso y masa</h2>
+  <h3>Kilos, libras y onzas</h3>
+  <p>La libra avoirdupois, la que se usa en Estados Unidos y Reino Unido, pesa exactamente 0,45359237 kilogramos. La onza es una dieciseisava parte de la libra: 28,349523125 gramos. Con esos valores se resuelven las tres consultas más habituales: pasar tu peso de kilos a libras, convertir una receta americana de onzas a gramos y comprobar el límite de equipaje de una aerolínea que lo da en libras.</p>
+  <h3>El stone, la unidad británica para el peso corporal</h3>
+  <p>En el Reino Unido y en Irlanda es normal decir que alguien pesa «once stone y cuatro libras». Un stone son catorce libras, es decir, 6,35029318 kilos. Si tienes que rellenar un formulario o seguir una dieta publicada en una web británica, esta equivalencia te ahorra la cuenta mental.</p>
+  <h3>Masa y peso no son lo mismo</h3>
+  <p>En física, la masa se mide en kilogramos y el peso, que es una fuerza, en newtons. En el uso cotidiano se emplea «peso» para la masa, y así lo hace esta herramienta. Convierte entre unidades de masa, que es lo que hace cualquier báscula de cocina o de baño.</p><p>El quilate, por último, es una medida de gemas: 0,2 gramos. No hay que confundirlo con el quilate que indica la pureza del oro, que se expresa sobre veinticuatro partes.</p>
+  <p class="cu-volver"><a href="?magnitud=peso">Convertir peso y masa</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-volumen" aria-labelledby="cu-volumen-titulo">
+  <h2 id="cu-volumen-titulo">Volumen</h2>
+  <h3>Litros y galones: cuál es cuál</h3>
+  <p>Hay dos galones. El estadounidense mide 3,785411784 litros y el imperial, que se usa en el Reino Unido, 4,54609. La diferencia es de un 20 %, y confundirlos estropea una receta o un cálculo de consumo. Por eso el conversor los separa y los etiqueta de forma explícita, y lo mismo ocurre con las pintas.</p>
+  <h3>Recetas americanas: tazas y cucharadas</h3>
+  <p>Las recetas de Estados Unidos miden en tazas, onzas líquidas y cucharadas. Una taza son 236,59 mililitros, una cucharada 14,79 y una cucharadita 4,93. Si sigues una receta de repostería de un blog estadounidense, escribe el número de tazas, elige Taza de origen y Mililitro de destino. Ten en cuenta que, en repostería, medir en gramos con una báscula es más exacto que hacerlo en volumen.</p>
+  <h3>Metros cúbicos, centímetros cúbicos y cilindrada</h3>
+  <p>Un metro cúbico contiene mil litros, y un litro son mil centímetros cúbicos. La cilindrada de un motor se da en centímetros cúbicos: un motor de 1.600 cm³ tiene una cilindrada de 1,6 litros. Los consumos de agua de la factura se expresan en metros cúbicos.</p>
+  <p class="cu-volver"><a href="?magnitud=volumen">Convertir volumen</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-superficie" aria-labelledby="cu-superficie-titulo">
+  <h2 id="cu-superficie-titulo">Superficie</h2>
+  <h3>Hectáreas, acres y metros cuadrados</h3>
+  <p>Una hectárea es un cuadrado de cien metros de lado: 10.000 m². Un acre, la medida agraria anglosajona, equivale a 4.046,86 m², de modo que una hectárea son unos 2,47 acres. En anuncios de fincas, en documentos de catastro y en propiedades del extranjero verás las dos unidades, y este conversor las traduce en ambos sentidos.</p>
+  <h3>Pisos y locales: pies cuadrados</h3>
+  <p>En Estados Unidos y Reino Unido los inmuebles se anuncian en pies cuadrados. Un apartamento de 800 ft² tiene 74,32 m². Para pasar de metros cuadrados a pies cuadrados se multiplica por 10,7639. Elige la unidad de origen, escribe la superficie y lee el resultado sin hacer la cuenta.</p>
+  <h3>Superficies pequeñas y muy grandes</h3>
+  <p>En el extremo pequeño tienes milímetros y centímetros cuadrados, útiles para piezas, azulejos o circuitos. En el grande, kilómetros cuadrados y millas cuadradas, que sirven para provincias, parques naturales o países. Un kilómetro cuadrado son cien hectáreas, y una milla cuadrada, 259 hectáreas. No confundas la superficie con la longitud: un lado que se duplica multiplica el área por cuatro.</p>
+  <p class="cu-volver"><a href="?magnitud=superficie">Convertir superficie</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-temperatura" aria-labelledby="cu-temperatura-titulo">
+  <h2 id="cu-temperatura-titulo">Temperatura</h2>
+  <h3>Fórmulas entre Celsius, Fahrenheit y Kelvin</h3>
+  <p>Para pasar de Celsius a Fahrenheit se multiplica por 9/5 y se suman 32. Para el camino inverso se restan 32 y se multiplica por 5/9. El kelvin tiene la misma escala que el grado Celsius, pero empieza en el cero absoluto: se suma 273,15 a los grados Celsius. El grado Rankine es el equivalente de Kelvin para la escala Fahrenheit.</p>
+  <h3>Casos prácticos: horno, tiempo y fiebre</h3>
+  <p>Las recetas de Estados Unidos dan el horno en Fahrenheit: 350 °F son 176,7 °C, y 400 °F, 204,4 °C. El parte meteorológico de un viaje a Londres o Nueva York puede darte 68 °F, que son 20 °C. Un termómetro que marca 100,4 °F equivale a 38 °C. Cada valor se calcula al momento, sin pulsar ningún botón.</p>
+  <h3>El cero absoluto y los valores imposibles</h3>
+  <p>Ninguna temperatura puede estar por debajo de −273,15 °C, que es el cero absoluto, 0 K. Si escribes un valor menor, la herramienta te lo indica en lugar de devolver un número sin sentido. Hay un punto curioso: −40 es la única temperatura que coincide en Celsius y en Fahrenheit.</p>
+  <p class="cu-volver"><a href="?magnitud=temperatura">Convertir temperatura</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-tiempo" aria-labelledby="cu-tiempo-titulo">
+  <h2 id="cu-tiempo-titulo">Tiempo</h2>
+  <h3>De horas a minutos y de días a segundos</h3>
+  <p>Una hora tiene 60 minutos o 3.600 segundos, y un día, 24 horas, es decir, 86.400 segundos. Estas equivalencias sirven para calcular la duración de un vídeo, el tiempo de un trayecto, una jornada laboral o la cuenta atrás de una tarea. Para convertir una hora y media, escribe 1,5 y elige Hora como unidad de origen.</p>
+  <h3>Mes y año: duraciones medias</h3>
+  <p>El mes y el año no tienen una longitud fija. Para poder convertir, la herramienta toma el año medio del calendario gregoriano, de 365,25 días, y el mes medio, un doceavo del año, 30,4375 días. Si necesitas contar días reales entre dos fechas concretas, que dependen de los meses y los años bisiestos, usa mejor una calculadora de fechas.</p>
+  <h3>Escalas pequeñas y grandes</h3>
+  <p>En los extremos, el microsegundo y el milisegundo se emplean en informática, audio o fotografía, y la década y el siglo, en historia. Un siglo son 100 años o 36.525 días. Con unidades tan dispares, el resultado puede salir en notación científica, que sigue siendo exacto.</p>
+  <p class="cu-volver"><a href="?magnitud=tiempo">Convertir tiempo</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-velocidad" aria-labelledby="cu-velocidad-titulo">
+  <h2 id="cu-velocidad-titulo">Velocidad</h2>
+  <h3>Kilómetros por hora, millas por hora y metros por segundo</h3>
+  <p>Para pasar de m/s a km/h se multiplica por 3,6, y al revés se divide. Una milla por hora son 1,609344 km/h. Un coche a 120 km/h va a 33,3 m/s, o a 74,6 mph. Esto último es lo que verás en el velocímetro de un coche de importación o en las señales de tráfico de Reino Unido y de Estados Unidos.</p>
+  <h3>Nudos para barcos y aviones</h3>
+  <p>Un nudo es una milla náutica por hora, es decir, 1,852 km/h. Se emplea en navegación marítima y aérea: un velero que marcha a 6 nudos recorre unos 11,1 km/h. El nombre viene de los nudos de la cuerda con la que se medía la velocidad desde la popa.</p>
+  <h3>Mach y velocidad de la luz</h3>
+  <p>El número Mach compara una velocidad con la del sonido, que depende de la temperatura y la altitud. Aquí se toma el valor de 340,29 m/s, el del nivel del mar a 15 °C, así que 1 Mach son 1.225 km/h. A mayor altura el sonido se propaga más despacio, y la equivalencia cambia. La luz, en el vacío, recorre exactamente 299.792.458 metros por segundo.</p>
+  <p class="cu-volver"><a href="?magnitud=velocidad">Convertir velocidad</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-presion" aria-labelledby="cu-presion-titulo">
+  <h2 id="cu-presion-titulo">Presión</h2>
+  <h3>Presión de neumáticos: bar y psi</h3>
+  <p>En España la presión de los neumáticos se da en bar, pero los manómetros de muchas gasolineras y los manuales de coches importados usan psi. Un bar son 14,5 psi, de manera que 2,2 bar equivalen a unos 32 psi. Escribe la cantidad, elige el bar como origen y psi como destino, y evita las cuentas de cabeza justo antes de inflar la rueda.</p>
+  <h3>Tiempo atmosférico y presión arterial</h3>
+  <p>En meteorología, la presión se da en hectopascales o milibares, que son lo mismo: la presión atmosférica normal, 1 atm, son 1.013,25 hPa. En el ámbito sanitario, los tensiómetros miden en milímetros de mercurio. Esta herramienta ofrece únicamente la conversión de unidades, no valora ninguna medición.</p>
+  <h3>Unidades técnicas y científicas</h3>
+  <p>El pascal es la unidad del Sistema Internacional, un newton por metro cuadrado. Es una unidad pequeña, y por eso se usan sus múltiplos: kilopascal en ingeniería y megapascal en resistencia de materiales y circuitos hidráulicos. El torr es 1/760 de atmósfera y el kilogramo-fuerza por centímetro cuadrado, la antigua atmósfera técnica, todavía aparece en manómetros industriales.</p>
+  <p class="cu-volver"><a href="?magnitud=presion">Convertir presión</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-energia" aria-labelledby="cu-energia-titulo">
+  <h2 id="cu-energia-titulo">Energía</h2>
+  <h3>Calorías y julios en las etiquetas de los alimentos</h3>
+  <p>La energía de los alimentos aparece en kilocalorías y en kilojulios. Una kilocaloría son 4,184 kilojulios, así que un producto de 250 kcal tiene 1.046 kJ. Lo que en el lenguaje cotidiano se llama «caloría» en una etiqueta es, en realidad, una kilocaloría, o sea, mil calorías de las de física.</p>
+  <h3>Kilovatios hora de la factura de la luz</h3>
+  <p>La factura eléctrica se mide en kilovatios hora. Un kWh equivale a 3.600 kJ, a 3,6 millones de julios y a 860 kcal. Una bombilla de 10 vatios encendida durante cien horas gasta un kWh. Para comparar aparatos, convierte su consumo en vatios hora o en kWh y multiplícalo por el precio que te cobra la comercializadora.</p>
+  <h3>BTU, pie-libra y electronvoltio</h3>
+  <p>El BTU, unidad térmica británica, aparece en la potencia de los aparatos de aire acondicionado y calderas: 1 BTU son 1.055,06 julios. El pie-libra fuerza se usa en balística y mecánica. El electronvoltio, una cantidad ínfima, es la unidad de la física de partículas. Estos números pueden salir en notación científica.</p>
+  <p class="cu-volver"><a href="?magnitud=energia">Convertir energía</a></p>
+  </section>
+  <section class="cu-bloque" id="cu-datos" aria-labelledby="cu-datos-titulo">
+  <h2 id="cu-datos-titulo">Almacenamiento digital</h2>
+  <h3>Unidades decimales y binarias: por qué no coinciden</h3>
+  <p>Un gigabyte son mil millones de bytes y un gibibyte son 1.073.741.824. Parecen lo mismo, pero no lo son: los fabricantes de discos y memorias usan las unidades decimales (kB, MB, GB, TB), mientras que Windows muestra el tamaño con unidades binarias aunque las llame GB. Por eso un disco de 1 TB aparece con unos 931 GB en el explorador de archivos. No falta nada: se está midiendo con otra regla.</p><p>Este conversor incluye las dos familias por separado, con los nombres oficiales: kibibyte, mebibyte, gibibyte y tebibyte para las binarias.</p>
+  <h3>Bits, bytes y velocidad de conexión</h3>
+  <p>Un byte tiene ocho bits. Las compañías de internet anuncian la velocidad en megabits por segundo, y los navegadores muestran las descargas en megabytes por segundo. Una línea de 600 Mbit/s descarga, como máximo, 75 MB/s, que es el resultado de dividir entre ocho. Escribe 600 en la cantidad, elige Megabit de origen y Megabyte de destino para comprobarlo.</p>
+  <h3>Cómo usar el conversor de almacenamiento</h3>
+  <p>Escribe la cantidad, elige la unidad de origen y la de destino. El resultado principal se actualiza al momento, y debajo aparece una tabla con la equivalencia en las catorce unidades. El botón de intercambio invierte origen y destino, y puedes copiar el resultado con un clic. Los números admiten coma o punto decimal.</p>
+  <p class="cu-volver"><a href="?magnitud=datos">Convertir almacenamiento digital</a></p>
+  </section>
+  <aside class="anuncio anuncio--texto" aria-label="Publicidad" data-posicion="texto">
+  <p class="anuncio-rotulo">Publicidad</p>
+  <ins class="adsbygoogle adsbygoogle--articulo" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-9072387937265621" data-ad-slot="7386689829"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+
+<h2>Preguntas frecuentes</h2>
+  <details>
+  <summary>¿Cuántos centímetros tiene una pulgada?</summary>
+  <p>Exactamente 2,54. Es una definición internacional, no una aproximación.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos kilómetros son 10 millas?</summary>
+  <p>16,09344 kilómetros. Un kilómetro equivale a unas 0,6214 millas.</p>
+  </details>
+  <details>
+  <summary>¿Qué es una milla náutica?</summary>
+  <p>Una unidad de navegación marítima y aérea de 1.852 metros, distinta de la milla terrestre.</p>
+  </details>
+  <details>
+  <summary>¿Puedo introducir decimales?</summary>
+  <p>Sí, con coma o con punto. El resultado usa el formato español, con coma decimal y punto en los miles.</p>
+  </details>
+  <details>
+  <summary>¿Cuántas libras son 70 kilos?</summary>
+  <p>Unas 154,32 libras. Se divide el peso en kilos entre 0,45359237.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos gramos tiene una onza?</summary>
+  <p>28,349523125 gramos, aunque en recetas se suele redondear a 28 o 30.</p>
+  </details>
+  <details>
+  <summary>¿Una tonelada son mil kilos?</summary>
+  <p>Sí, la tonelada métrica equivale a 1.000 kg. No es la tonelada corta estadounidense, que no incluye este conversor.</p>
+  </details>
+  <details>
+  <summary>¿Hay que registrarse para convertir?</summary>
+  <p>No. La herramienta funciona en tu navegador, sin cuenta y sin guardar nada.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos mililitros tiene una taza?</summary>
+  <p>La taza estadounidense equivale a 236,5882365 ml. En recetas se redondea a 240 ml.</p>
+  </details>
+  <details>
+  <summary>¿Qué diferencia hay entre el galón de EE. UU. y el británico?</summary>
+  <p>El estadounidense mide 3,785 litros y el británico 4,546 litros, aproximadamente un 20 % más.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos litros hay en un metro cúbico?</summary>
+  <p>Mil litros. Un depósito de 2 m³ contiene 2.000 litros.</p>
+  </details>
+  <details>
+  <summary>¿Puedo convertir líquidos y sólidos?</summary>
+  <p>La herramienta convierte volumen, no masa. Para pasar de volumen a peso hace falta la densidad del producto.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos metros cuadrados tiene una hectárea?</summary>
+  <p>10.000 m². También equivale a 0,01 km² o a 2,471 acres.</p>
+  </details>
+  <details>
+  <summary>¿Cuántas hectáreas son 1 km²?</summary>
+  <p>100 hectáreas. Un kilómetro cuadrado es un cuadrado de mil metros de lado.</p>
+  </details>
+  <details>
+  <summary>¿Cómo paso de pies cuadrados a metros cuadrados?</summary>
+  <p>Multiplica por 0,09290304 o usa el conversor: escribe los pies cuadrados y elige metros cuadrados.</p>
+  </details>
+  <details>
+  <summary>¿La herramienta guarda mis consultas?</summary>
+  <p>No. No se almacena ninguna cantidad ni historial en tu equipo ni se envía a ningún servidor.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos grados Fahrenheit son 0 °C?</summary>
+  <p>32 °F. Es el punto de congelación del agua en la escala Fahrenheit.</p>
+  </details>
+  <details>
+  <summary>¿Se escribe «grados Kelvin»?</summary>
+  <p>No. Se dice simplemente «kelvin» y se escribe K, sin el símbolo de grado.</p>
+  </details>
+  <details>
+  <summary>¿Por qué me dice que el valor es imposible?</summary>
+  <p>Porque has escrito una temperatura inferior al cero absoluto, −273,15 °C, −459,67 °F o 0 K.</p>
+  </details>
+  <details>
+  <summary>¿Admite números negativos y decimales?</summary>
+  <p>Sí, con coma o con punto. Escribe, por ejemplo, −5,5 o 36,6.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos minutos tiene un día?</summary>
+  <p>1.440 minutos: 24 horas multiplicadas por 60.</p>
+  </details>
+  <details>
+  <summary>¿Cuántas horas tiene un año?</summary>
+  <p>8.766 horas en un año medio de 365,25 días, y 8.760 en un año de 365 días sin bisiesto.</p>
+  </details>
+  <details>
+  <summary>¿Por qué un mes equivale a 30,4375 días?</summary>
+  <p>Es el promedio: 365,25 días entre doce meses. Los meses reales tienen entre 28 y 31 días.</p>
+  </details>
+  <details>
+  <summary>¿Sirve para calcular la diferencia entre dos fechas?</summary>
+  <p>No. Convierte duraciones. Para fechas concretas usa una calculadora de días entre fechas.</p>
+  </details>
+  <details>
+  <summary>¿Cómo paso de km/h a m/s?</summary>
+  <p>Divide entre 3,6. Por ejemplo, 90 km/h son 25 m/s.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos km/h son 60 millas por hora?</summary>
+  <p>96,56 km/h. Cada milla por hora equivale a 1,609344 km/h.</p>
+  </details>
+  <details>
+  <summary>¿Qué es un nudo?</summary>
+  <p>Una milla náutica por hora, o sea, 1,852 km/h.</p>
+  </details>
+  <details>
+  <summary>¿El valor de Mach es exacto?</summary>
+  <p>Es el valor estándar al nivel del mar, a 15 °C. En altura, la velocidad del sonido es menor.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos psi son 2 bar?</summary>
+  <p>Unos 29 psi. Un bar equivale a 14,5038 psi.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos pascales tiene una atmósfera?</summary>
+  <p>101.325 pascales, o 1.013,25 hPa.</p>
+  </details>
+  <details>
+  <summary>¿Son lo mismo mmHg y torr?</summary>
+  <p>Son casi idénticos: 1 torr es 1/760 de atmósfera, y 1 mmHg se define con la densidad del mercurio. La diferencia es de una parte entre siete millones.</p>
+  </details>
+  <details>
+  <summary>¿Sirve para medir mi presión?</summary>
+  <p>No. Solo convierte unidades. Un manómetro o un tensiómetro son los que miden.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos kJ tiene una kcal?</summary>
+  <p>4,184 kJ. Para pasar de kcal a kJ se multiplica por 4,184.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos kWh son 3.600 kJ?</summary>
+  <p>Un kWh. Un kilovatio hora es la energía de un aparato de 1.000 vatios funcionando durante una hora.</p>
+  </details>
+  <details>
+  <summary>¿La caloría de un alimento es una kilocaloría?</summary>
+  <p>Sí. Las etiquetas con «Cal» o «calorías» hablan de kilocalorías.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos julios son 1 BTU?</summary>
+  <p>Unos 1.055 julios, concretamente 1.055,05585262 J en la definición de las tablas internacionales.</p>
+  </details>
+  <details>
+  <summary>¿Por qué un disco de 1 TB muestra 931 GB?</summary>
+  <p>Porque el fabricante cuenta 1 TB como un billón de bytes y el sistema operativo lo divide entre 1.073.741.824 para expresarlo en gibibytes: 931,32.</p>
+  </details>
+  <details>
+  <summary>¿Cuántos MB tiene un GB?</summary>
+  <p>Mil megabytes en el sistema decimal y 1.024 mebibytes en el binario. Elige la pareja de unidades que corresponda a tu caso.</p>
+  </details>
+  <details>
+  <summary>¿Qué diferencia hay entre Mb y MB?</summary>
+  <p>La b minúscula indica bits y la B mayúscula indica bytes. Un megabyte equivale a ocho megabits.</p>
+  </details>
+  <details>
+  <summary>¿El resultado queda guardado?</summary>
+  <p>No. La conversión se calcula en tu navegador y desaparece al cerrar o recargar la página.</p>
+  </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
+</div>
+
+    <aside class="herr-privacidad" aria-label="Privacidad">
+      <p><strong>Sin registro y sin subir nada.</strong> Esta herramienta funciona en tu navegador: lo que escribes o eliges no se envía a ningún servidor ni se guarda en tu dispositivo.</p>
+    </aside>
+    
+    <aside class="anuncio anuncio--relacionados" aria-label="Publicidad" data-posicion="relacionados">
+  <p class="anuncio-rotulo">Publicidad</p>
+  <ins class="adsbygoogle" data-ad-format="autorelaxed" data-matched-content-ui-type="image_stacked" data-matched-content-rows-num="2,1" data-matched-content-columns-num="1,3" data-ad-client="ca-pub-9072387937265621" data-ad-slot="2068794861"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+
+  </div>
+</article>
+
+</main>
+<footer class="pie">
+  <div class="contenedor pie-interior">
+    <div class="pie-marca">
+      <a class="pie-logo" href="../../"><img src="../../assets/img/logo-claro.svg" alt="TrabajoYJuego, ir a la portada" width="311" height="52" loading="lazy" decoding="async"></a>
+      <p class="pie-lema">Herramientas y guías para trabajar. Juegos y tests para parar.</p>
+    </div>
+    <nav class="pie-nav" aria-label="Secciones, en el pie de página">
+      <div class="pie-grupo" data-grupo="trabajo">
+        <h2 class="pie-grupo-titulo">Trabajo</h2>
+        <ul>
+          <li><a href="../../herramientas/">Herramientas</a></li>
+          <li><a href="../../recursos/">Recursos</a></li>
+        </ul>
+      </div>
+      <div class="pie-grupo" data-grupo="juego">
+        <h2 class="pie-grupo-titulo">Juego</h2>
+        <ul>
+          <li><a href="../../juegos/">Juegos</a></li>
+          <li><a href="../../tests/">Tests</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+  <nav class="contenedor pie-legales" aria-label="Información legal">
+    <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
+      <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
+      <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
+      <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
+      <li><a href="../../legal/condiciones-de-uso/">Condiciones de uso</a></li>
+      <li><a href="../../legal/publicidad-y-transparencia/">Publicidad y transparencia</a></li>
+      <li><a href="../../legal/contacto/">Contacto</a></li>
+      <li><a href="../../actualizaciones/">Actualizaciones</a></li>
+      <li><a href="../../legal/politica-de-cookies/#configurar">Configurar cookies</a></li>
+    </ul>
+  </nav>
+  <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
+</footer>
+
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
+<script src="../../assets/js/herramientas.js?v=8989552e" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
+<script src="app.js?v=28574177" defer></script>
+</body>
+</html>

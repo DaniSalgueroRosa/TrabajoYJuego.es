@@ -637,7 +637,7 @@ if(!r)return;
 try{
 fn(r);
 var carga = r.querySelector('#herr-carga');
-if(carga &&[].some.call(r.children,function(x){return x !== carga && x.tagName !== 'NOSCRIPT';}))carga.remove();
+if(carga &&[].some.call(r.children,function(x){return x !== carga && x.tagName !== 'NOSCRIPT' && !x.hidden;}))carga.remove();
 }catch(e){global.__THerror = e;TH.vaciar(r).appendChild(h('p',{class: 'herr-estado herr-estado--error',role: 'alert',texto: 'No se ha podido iniciar la herramienta. Recarga la página.'}));throw e;}
 };
 })(typeof window !== 'undefined' ? window : globalThis);

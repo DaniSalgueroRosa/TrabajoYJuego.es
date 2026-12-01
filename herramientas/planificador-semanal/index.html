@@ -29,9 +29,9 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/herramientas.css?v=2ef23fd3">
-<link rel="stylesheet" href="app.css?v=e547ec6a">
+<link rel="stylesheet" href="app.css?v=df928125">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Planificador semanal","description":"Planifica tu semana: apunta las tareas de cada día, añade notas y descarga una hoja semanal en PDF o imagen lista para imprimir.","url":"https://trabajoyjuego.es/herramientas/planificador-semanal/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"UtilitiesApplication","datePublished":"2026-11-14","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://trabajoyjuego.es/herramientas/"},{"@type":"ListItem","position":3,"name":"Fecha y organización","item":"https://trabajoyjuego.es/herramientas/categoria/fechas/"},{"@type":"ListItem","position":4,"name":"Planificador semanal","item":"https://trabajoyjuego.es/herramientas/planificador-semanal/"}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Se guarda mi planificación?","acceptedAnswer":{"@type":"Answer","text":"No. Nada se almacena en el navegador ni se envía a un servidor, por eso conviene descargar el PDF o la imagen antes de salir."}},{"@type":"Question","name":"¿Por qué la semana empieza en lunes?","acceptedAnswer":{"@type":"Answer","text":"Porque es la costumbre en España y la que sigue la numeración ISO de semanas. El día que elijas puede ser cualquiera de la semana."}},{"@type":"Question","name":"¿Puedo imprimir sólo las tareas de lunes a viernes?","acceptedAnswer":{"@type":"Answer","text":"Sí. Desmarca «Incluir sábado y domingo» y la hoja tendrá cinco columnas."}},{"@type":"Question","name":"¿Qué pasa si una tarea no cabe?","acceptedAnswer":{"@type":"Answer","text":"Se recorta, se añade una línea con el número de tareas que faltan y la herramienta te avisa al crear el archivo."}}]}</script>
@@ -53,6 +53,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -60,7 +73,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -161,6 +174,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -174,7 +188,8 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
-<script src="../../assets/js/herramientas.js?v=b4cba451" defer></script>
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
+<script src="../../assets/js/herramientas.js?v=8989552e" defer></script>
 <script src="app.js?v=b80cb263" defer></script>
 </body>
 </html>

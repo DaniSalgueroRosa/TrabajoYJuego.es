@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/herramientas.css?v=2ef23fd3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de regla de tres","description":"Resuelve reglas de tres simples, directas e inversas, con el planteamiento y los pasos explicados.","url":"https://trabajoyjuego.es/herramientas/calculadora-de-regla-de-tres/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"UtilitiesApplication","datePublished":"2026-11-14","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://trabajoyjuego.es/herramientas/"},{"@type":"ListItem","position":3,"name":"Calculadoras","item":"https://trabajoyjuego.es/herramientas/categoria/calculadoras/"},{"@type":"ListItem","position":4,"name":"Calculadora de regla de tres","item":"https://trabajoyjuego.es/herramientas/calculadora-de-regla-de-tres/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -102,6 +115,11 @@
 
 <h2>Cómo se resuelve</h2>
   <p>En la directa, X = B × C ÷ A. En la inversa, X = A × B ÷ C. La herramienta te muestra el planteamiento con tus números y la operación que ha hecho para llegar a X. Admite decimales con coma o con punto y no necesita que los datos sean enteros.</p>
+  <h2>Más ejemplos, paso a paso</h2>
+  <p><strong>Directa:</strong> una receta para 4 personas lleva 300 gramos de pasta. Para 7: X = 300 × 7 ÷ 4 = 525 gramos. Más personas, más pasta, en la misma proporción.</p>
+  <p><strong>Inversa:</strong> un viaje a 90 km/h dura 4 horas. A 120 km/h: X = 90 × 4 ÷ 120 = 3 horas. Más velocidad, menos tiempo.</p>
+  <p><strong>Compuesta, encadenando dos simples:</strong> 3 impresoras imprimen 600 páginas en 10 minutos; ¿cuántas imprimen 5 impresoras en 6 minutos? Primero, con más impresoras se imprime más (directa): 600 × 5 ÷ 3 = 1.000 páginas en 10 minutos. Después, con menos tiempo se imprime menos (también directa): 1.000 × 6 ÷ 10 = 600 páginas.</p>
+  <p>El error típico es aplicar la directa a todo. Antes de calcular, haz la pregunta del doble: si una cantidad se duplica, ¿la otra se duplica o se reduce a la mitad? Y comprueba si el resultado tiene sentido: si más obreros te salen más días, algo está al revés.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Cómo sé si es directa o inversa?</summary>
@@ -119,6 +137,12 @@
     <summary>¿Por qué da error con ceros?</summary>
     <p>Porque habría una división entre cero. En la directa A no puede ser 0 y en la inversa lo es C.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <aside class="herr-privacidad" aria-label="Privacidad">
@@ -160,6 +184,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -173,7 +198,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
-<script src="../../assets/js/herramientas.js?v=b4cba451" defer></script>
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
+<script src="../../assets/js/herramientas.js?v=8989552e" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=3518cb83" defer></script>
 </body>
 </html>

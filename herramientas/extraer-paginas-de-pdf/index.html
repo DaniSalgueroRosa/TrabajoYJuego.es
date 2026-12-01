@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=b5ee6ec0">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
 <link rel="stylesheet" href="../../assets/css/herramientas.css?v=2ef23fd3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Extraer páginas de PDF","description":"Crea un PDF nuevo solo con las páginas que elijas de otro documento, en el orden que escribas.","url":"https://trabajoyjuego.es/herramientas/extraer-paginas-de-pdf/","inLanguage":"es","isAccessibleForFree":true,"operatingSystem":"Any","browserRequirements":"Requiere JavaScript","applicationCategory":"UtilitiesApplication","datePublished":"2026-11-14","image":"https://trabajoyjuego.es/assets/img/og.png","isPartOf":{"@id":"https://trabajoyjuego.es/#sitio"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Herramientas","item":"https://trabajoyjuego.es/herramientas/"},{"@type":"ListItem","position":3,"name":"PDF y documentos","item":"https://trabajoyjuego.es/herramientas/categoria/pdf-documentos/"},{"@type":"ListItem","position":4,"name":"Extraer páginas de PDF","item":"https://trabajoyjuego.es/herramientas/extraer-paginas-de-pdf/"}]}</script>
@@ -52,6 +52,19 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+  <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+    <span class="solo-lectores">Buscar en el sitio</span>
+  </button>
+  <form class="buscador-panel" id="buscador-panel-cab" role="search" aria-label="Buscar en el sitio" action="#">
+    <label class="solo-lectores" for="buscador-campo-cab">Buscar herramientas, guías, juegos y tests</label>
+    <input class="buscador-campo" id="buscador-campo-cab" type="search" name="q" placeholder="Buscar…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="buscador-lista-cab" data-buscador-campo disabled>
+    <ul class="buscador-lista" id="buscador-lista-cab" role="listbox" aria-label="Resultados" data-buscador-lista hidden></ul>
+    <p class="solo-lectores" role="status" aria-live="polite" data-buscador-estado></p>
+  </form>
+</div>
+
   </div>
 </header>
 
@@ -59,7 +72,7 @@
 <div class="contenedor anuncio-marco">
   <aside class="anuncio anuncio--cabecera" aria-label="Publicidad" data-posicion="cabecera">
     <p class="anuncio-rotulo">Publicidad</p>
-    <ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins>
+    <div class="anuncio-hueco"><ins class="adsbygoogle" data-ad-client="ca-pub-9072387937265621" data-ad-slot="4594885858" data-ad-format="horizontal" data-full-width-responsive="false"></ins></div>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
 </div>
@@ -102,6 +115,16 @@
 
 <h2>Consejos</h2>
   <ul><li>Si repites una página en la lista, saldrá repetida en el resultado.</li><li>Puedes usar «8-» para decir «de la 8 hasta el final».</li><li>Los PDF protegidos con contraseña tienes que desbloquearlos primero.</li><li>Si el resultado no es el esperado, vuelve a elegir el PDF original y cambia la lista de páginas.</li></ul>
+  <h2>Ejemplos de listas de páginas</h2>
+  <p>La lista admite cualquier combinación, y el resultado sigue siempre el orden en que escribes:</p>
+  <ul>
+    <li><strong>1</strong>: solo la portada, por ejemplo para usarla como miniatura.</li>
+    <li><strong>1, 3, 5</strong>: tres páginas sueltas en un documento de tres páginas.</li>
+    <li><strong>10-12, 2</strong>: el anexo de las páginas 10 a 12 y, después, la página 2.</li>
+    <li><strong>8-</strong>: todo desde la página 8 hasta el final, sin tener que saber cuántas hay.</li>
+  </ul>
+  <p>Ten en cuenta que los números son los del archivo, contando desde la primera hoja del PDF, no los que aparecen impresos en el documento. En muchos libros y memorias la numeración impresa empieza más tarde, después de la portada y el índice, así que la «página 5» del texto puede ser la séptima del archivo. Si dudas, ábrelo en el visor y fíjate en el número que muestra la barra de herramientas.</p>
+  <p>Si después necesitas reducir el tamaño del resultado para enviarlo, pásalo por Comprimir PDF; y si quieres juntarlo con otros documentos, usa Unir PDF.</p>
   <h2>Preguntas frecuentes</h2>
   <details>
     <summary>¿Puedo cambiar el orden de las páginas con esto?</summary>
@@ -119,6 +142,12 @@
     <summary>¿Sube mi documento a internet?</summary>
     <p>No. Todo ocurre en tu navegador.</p>
   </details>
+<aside class="anuncio-lateral" aria-label="Publicidad" data-posicion="lateral" data-lateral>
+  <div class="anuncio-lateral-pegado">
+    <p class="anuncio-rotulo">Publicidad</p>
+    <ins class="adsbygoogle adsbygoogle--lateral" data-ad-client="ca-pub-9072387937265621" data-ad-slot="6951701865"></ins>
+  </div>
+</aside>
 </div>
 
     <aside class="herr-privacidad" aria-label="Privacidad">
@@ -160,6 +189,7 @@
   </div>
   <nav class="contenedor pie-legales" aria-label="Información legal">
     <ul>
+      <li><a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a></li>
       <li><a href="../../legal/aviso-legal/">Aviso legal</a></li>
       <li><a href="../../legal/politica-de-privacidad/">Política de privacidad</a></li>
       <li><a href="../../legal/politica-de-cookies/">Política de cookies</a></li>
@@ -173,7 +203,9 @@
   <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
 </footer>
 
-<script src="../../assets/js/herramientas.js?v=b4cba451" defer></script>
+<script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>
+<script src="../../assets/js/herramientas.js?v=8989552e" defer></script>
+<script src="../../assets/js/anuncio.js?v=e25ae78c" defer></script>
 <script src="app.js?v=3b4b8002" defer></script>
 </body>
 </html>
