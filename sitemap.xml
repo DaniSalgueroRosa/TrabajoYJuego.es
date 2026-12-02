@@ -101,10 +101,6 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/herramientas/calculadora-basica/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/herramientas/calculadora-cientifica/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
@@ -253,14 +249,6 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/herramientas/inversor-de-texto/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/generador-lorem-ipsum/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/herramientas/calculadora-de-tiempo-de-lectura/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
@@ -365,10 +353,6 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/herramientas/generador-uuid/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/herramientas/generador-de-hashes/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
@@ -397,15 +381,7 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/herramientas/selector-aleatorio-de-nombres/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/herramientas/generador-de-sorteos/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/herramientas/lanzador-de-dados/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
@@ -457,7 +433,7 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/herramientas/humanizador-de-texto/</loc>
+    <loc>https://trabajoyjuego.es/herramientas/quitar-muletillas-de-un-texto/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
@@ -805,7 +781,7 @@
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/recursos/sorteos-equipos-dados-y-numeros-al-azar/</loc>
+    <loc>https://trabajoyjuego.es/recursos/sorteos-equipos-y-numeros-al-azar/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
@@ -965,10 +941,6 @@
     <lastmod>2026-11-13</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/juegos/reflejos/</loc>
-    <lastmod>2026-11-13</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/juegos/2048/</loc>
     <lastmod>2026-11-13</lastmod>
   </url>
@@ -1006,10 +978,6 @@
   </url>
   <url>
     <loc>https://trabajoyjuego.es/juegos/capitales/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/test-de-clics/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
@@ -1058,10 +1026,6 @@
   </url>
   <url>
     <loc>https://trabajoyjuego.es/juegos/las-cifras/</loc>
-    <lastmod>2026-11-14</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/juegos/test-de-mecanografia/</loc>
     <lastmod>2026-11-14</lastmod>
   </url>
   <url>
@@ -1305,10 +1269,6 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/categoria/relaciones/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/tests/categoria/espanol/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
@@ -1354,10 +1314,6 @@
   </url>
   <url>
     <loc>https://trabajoyjuego.es/tests/arrastrar-y-hacer-clic/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-tipeo-ppm/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
@@ -1441,47 +1397,11 @@
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-edad-mental/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/tests/test-de-los-16-tipos-de-personalidad/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>
-    <loc>https://trabajoyjuego.es/tests/test-soldado-poeta-o-rey/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-del-color-del-alma/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
     <loc>https://trabajoyjuego.es/tests/test-de-la-brujula-de-talentos/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-de-color-de-personalidad/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-del-hemisferio-cerebral-dominante/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-le-gusto/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-le-gusto-a-el-tambien/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/test-estoy-enamorado/</loc>
-    <lastmod>2026-11-15</lastmod>
-  </url>
-  <url>
-    <loc>https://trabajoyjuego.es/tests/calculadora-de-amor/</loc>
     <lastmod>2026-11-15</lastmod>
   </url>
   <url>

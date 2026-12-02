@@ -9,3 +9,9 @@
 /herramientas/conversor-de-tiempo/ /herramientas/conversor-de-unidades/?magnitud=tiempo 301
 /herramientas/conversor-de-velocidad/ /herramientas/conversor-de-unidades/?magnitud=velocidad 301
 /herramientas/conversor-de-volumen/ /herramientas/conversor-de-unidades/?magnitud=volumen 301
+/herramientas/humanizador-de-texto/ /herramientas/quitar-muletillas-de-un-texto/ 301
+/juegos/reflejos/ /tests/test-de-tiempo-de-reaccion/ 301
+/juegos/test-de-clics/ /tests/test-de-velocidad-de-cliqueo/ 301
+/juegos/test-de-mecanografia/ /herramientas/test-de-mecanografia/ 301
+/recursos/sorteos-equipos-dados-y-numeros-al-azar/ /recursos/sorteos-equipos-y-numeros-al-azar/ 301
+/tests/test-de-tipeo-ppm/ /herramientas/test-de-mecanografia/ 301

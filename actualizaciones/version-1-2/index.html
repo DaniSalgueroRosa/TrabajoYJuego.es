@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="anuncios-ocultos">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; https:; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https:; img-src &#x27;self&#x27; data: blob: https:; font-src &#x27;self&#x27; data: https:; connect-src &#x27;self&#x27; https:; media-src &#x27;self&#x27; blob: data: https:; worker-src &#x27;self&#x27; blob:; manifest-src &#x27;self&#x27;; frame-src https:; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;self&#x27;">
@@ -29,7 +29,7 @@
 <meta name="twitter:image" content="https://trabajoyjuego.es/assets/img/og.png">
 <link rel="preload" href="../../assets/fonts/cuadritos-400.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="../../assets/fonts/heros-400.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../../assets/css/comun.css?v=6b90fd9e">
+<link rel="stylesheet" href="../../assets/css/comun.css?v=6ec199f7">
 <link rel="stylesheet" href="../../assets/css/actualizaciones.css?v=19cd9e03">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Versión 1.2: Buscador y destacados de hoy","description":"Buscador en todas las páginas, destacados que cambian cada día en la portada, un conversor de unidades con diez magnitudes y guías más completas.","datePublished":"2026-12-01","dateModified":"2026-12-01","mainEntityOfPage":"https://trabajoyjuego.es/actualizaciones/version-1-2/","inLanguage":"es","image":"https://trabajoyjuego.es/assets/img/og.png","author":{"@id":"https://trabajoyjuego.es/#organizacion"},"publisher":{"@id":"https://trabajoyjuego.es/#organizacion"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://trabajoyjuego.es/"},{"@type":"ListItem","position":2,"name":"Actualizaciones","item":"https://trabajoyjuego.es/actualizaciones/"},{"@type":"ListItem","position":3,"name":"Versión 1.2: Buscador y destacados de hoy","item":"https://trabajoyjuego.es/actualizaciones/version-1-2/"}]}</script>
@@ -51,7 +51,7 @@
         <li data-grupo="juego"><a href="../../tests/">Tests</a></li>
       </ul>
     </nav>
-    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=9983ca90" data-raiz="../../">
+    <div class="buscador buscador--cabecera" data-buscador data-indice="../../assets/buscador.json?v=ea55b400" data-raiz="../../">
   <button type="button" class="buscador-lupa" data-buscador-lupa aria-expanded="false" aria-controls="buscador-panel-cab">
     <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
     <span class="solo-lectores">Buscar en el sitio</span>
@@ -92,6 +92,7 @@
   <li>Hay un buscador en todas las páginas: junto al menú en el ordenador y detrás de una lupa en el móvil.</li>
   <li>La portada tiene una barra de búsqueda grande y, en cada sección, cinco destacados que cambian cada día.</li>
   <li>Los diez conversores de medidas se han juntado en un solo <a href="../../herramientas/conversor-de-unidades/">Conversor de unidades</a>.</li>
+  <li>Los tests de mecanografía, de clics y de reflejos que estaban repetidos se han unido en una sola página cada uno, y el «Humanizador de texto» pasa a llamarse «Quitar muletillas de un texto».</li>
   <li>Nueva página <a href="../../legal/sobre-el-proyecto/">Sobre el proyecto</a>, con quién hace la web y cómo se prueba cada herramienta.</li>
   <li>Más de treinta herramientas, juegos y tests tienen textos más completos, con ejemplos resueltos.</li>
 </ul>
@@ -105,6 +106,15 @@
 
 <h2>Un solo conversor de unidades</h2>
 <p>Longitud, peso y masa, volumen, superficie, temperatura, tiempo, velocidad, presión, energía y almacenamiento digital están ahora en la misma herramienta: eliges la magnitud con un botón y conviertes al instante, con la tabla de todas las equivalencias. Debajo hay una guía de cada magnitud con ejemplos y las dudas más frecuentes. Las direcciones antiguas de cada conversor siguen funcionando y llevan directamente a la magnitud correspondiente.</p>
+
+<h2>Páginas unidas y un nombre más claro</h2>
+<p>Había páginas que hacían casi lo mismo. Ahora cada prueba está en un solo sitio, con todas sus opciones, y las direcciones antiguas te llevan a la nueva:</p>
+<ul>
+  <li><a href="../../herramientas/test-de-mecanografia/">Test de mecanografía</a>: reúne el juego del mismo nombre y el test de tipeo en PPM.</li>
+  <li><a href="../../tests/test-de-velocidad-de-cliqueo/">Test de velocidad de cliqueo</a>: incluye el antiguo juego «Test de clics».</li>
+  <li><a href="../../tests/test-de-tiempo-de-reaccion/">Test de tiempo de reacción</a>: incluye el antiguo juego «Reflejos».</li>
+  <li><a href="../../herramientas/quitar-muletillas-de-un-texto/">Quitar muletillas de un texto</a>: es el antiguo «Humanizador de texto». Funciona igual, pero el nombre dice mejor lo que hace: quita aperturas vacías, conectores repetidos y fórmulas largas, y señala las frases difíciles de leer.</li>
+</ul>
 
 <h2>Textos más completos</h2>
 <p>Muchas páginas tienen ahora ejemplos resueltos paso a paso y los errores más habituales: cómo se encadenan descuentos, cómo se calcula la media de un expediente por créditos, cómo comprobar una operación con la prueba del nueve o qué funciones de la hoja de cálculo corresponden a cada forma de redondear, entre otros.</p>
@@ -155,7 +165,7 @@
       <li><a href="../../legal/politica-de-cookies/#configurar">Configurar cookies</a></li>
     </ul>
   </nav>
-  <p class="contenedor pie-legal">© 2026 TrabajoYJuego</p>
+  <p class="contenedor pie-legal">© 2026 TrabajoYJuego. Sin registro y sin subir nada: lo que escribes o eliges no se envía a ningún servidor ni se guarda en tu dispositivo.</p>
 </footer>
 
 <script src="../../assets/js/buscador.js?v=23f28dd4" defer></script>

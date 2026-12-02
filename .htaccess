@@ -88,4 +88,10 @@ ErrorDocument 404 /404.html
   RewriteRule ^herramientas/conversor\-de\-tiempo/?$ /herramientas/conversor-de-unidades/?magnitud=tiempo [L,R=301]
   RewriteRule ^herramientas/conversor\-de\-velocidad/?$ /herramientas/conversor-de-unidades/?magnitud=velocidad [L,R=301]
   RewriteRule ^herramientas/conversor\-de\-volumen/?$ /herramientas/conversor-de-unidades/?magnitud=volumen [L,R=301]
+  RewriteRule ^herramientas/humanizador\-de\-texto/?$ /herramientas/quitar-muletillas-de-un-texto/ [L,R=301]
+  RewriteRule ^juegos/reflejos/?$ /tests/test-de-tiempo-de-reaccion/ [L,R=301]
+  RewriteRule ^juegos/test\-de\-clics/?$ /tests/test-de-velocidad-de-cliqueo/ [L,R=301]
+  RewriteRule ^juegos/test\-de\-mecanografia/?$ /herramientas/test-de-mecanografia/ [L,R=301]
+  RewriteRule ^recursos/sorteos\-equipos\-dados\-y\-numeros\-al\-azar/?$ /recursos/sorteos-equipos-y-numeros-al-azar/ [L,R=301]
+  RewriteRule ^tests/test\-de\-tipeo\-ppm/?$ /herramientas/test-de-mecanografia/ [L,R=301]
 </IfModule>
